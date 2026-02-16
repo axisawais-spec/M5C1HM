@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Document</title>
+</head>
+
+<body>
+
+    <p>
+        click the button to sort the array in acsending order
+    </p>
+    <button onclick="acsending()">
+        Acsending Order
+    </button>
+    <button onclick="decsending()">
+        Decsending Order
+    </button>
+    <p id="result">
+
+    </p>
+
+    <script>
+        var points = [5340, 334, 3, 5, 23, 10]
+        document.getElementById("result").innerHTML = points
+        function acsending() {
+            points.sort(function (a, b) {
+                return a - b
+            })
+            document.getElementById("result").innerHTML = points
+        }
+        function decsending() {
+            points.sort(function (a, b) {
+                return b - a
+            })
+            document.getElementById("result").innerHTML = points
+        }
+
+    </script>
+</body>
+
+</html>
